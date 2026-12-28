@@ -71,6 +71,7 @@ The dev server starts at `http://localhost:4321`.
 | `npm test`             | Run all tests                   |
 | `npm run test:watch`   | Run tests in watch mode         |
 | `npm run test:coverage`| Run tests with coverage report  |
+| `npm run test:smoke`   | Build the site, check `/host`    |
 
 ## Environment Variables
 

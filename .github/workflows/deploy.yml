@@ -44,6 +44,12 @@ jobs:
       - name: Run tests
         run: npm test
 
+      # Builds the site with a fake Firebase config: must run before the real build, which overwrites dist/
+      - name: Smoke test the production build
+        run: |
+          npx playwright install --with-deps --only-shell chromium
+          npm run test:smoke
+
       - name: Build
         run: npm run build
         env:
