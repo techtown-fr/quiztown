@@ -1,0 +1,33 @@
+.github/workflows/deploy.yml
+  s_d659c6ca33e587::t_20cd6be9b8796d 47-52
+README.md
+  s_d659c6ca33e587::t_3166830fcc2a1b 74
+astro.config.mjs
+  s_d659c6ca33e587::t_a14dba4415ea8e 27-31
+e2e/smoke.spec.ts
+  s_d659c6ca33e587::t_19542ef41fa3ca 1-19
+package.json
+  s_d659c6ca33e587::t_fe7e9669eb25f1 18-19
+playwright.config.ts
+  s_d659c6ca33e587::t_14be18dbea61ff 5
+playwright.smoke.config.ts
+  s_d659c6ca33e587::t_ee3d1bdbc36d1c 1-28
+tests/config/firebaseVersions.test.ts
+  s_d659c6ca33e587::t_2e232707b9cc08 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cb955f39f2803976eca54d46840c10bb11c16128",
+  "prompts": {},
+  "sessions": {
+    "s_d659c6ca33e587": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27915f87-7b07-430b-82bf-f37ddff927d1",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Julien Landuré <julien.landure@gmail.com>"
+    }
+  }
+}
