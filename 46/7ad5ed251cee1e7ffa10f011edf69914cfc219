@@ -1,0 +1,19 @@
+package-lock.json
+  s_d659c6ca33e587::t_7b20121990bf65 2026-2028,2038
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "467ad5ed251cee1e7ffa10f011edf69914cfc219",
+  "prompts": {},
+  "sessions": {
+    "s_d659c6ca33e587": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27915f87-7b07-430b-82bf-f37ddff927d1",
+        "model": "unknown"
+      },
+      "human_author": "Julien Landuré <julien.landure@gmail.com>"
+    }
+  }
+}
