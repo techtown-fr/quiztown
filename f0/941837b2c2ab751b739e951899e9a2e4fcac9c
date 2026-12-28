@@ -1,0 +1,31 @@
+playwright.config.ts
+  s_d659c6ca33e587::t_c197583e36c666 5
+README.md
+  s_d659c6ca33e587::t_c197583e36c666 74
+e2e/smoke.spec.ts
+  s_d659c6ca33e587::t_c197583e36c666 1-19
+playwright.smoke.config.ts
+  s_d659c6ca33e587::t_c197583e36c666 1-28
+tests/config/firebaseVersions.test.ts
+  s_d659c6ca33e587::t_c197583e36c666 1-25
+.github/workflows/deploy.yml
+  s_d659c6ca33e587::t_c197583e36c666 47-52
+package.json
+  s_d659c6ca33e587::t_c197583e36c666 18-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f0941837b2c2ab751b739e951899e9a2e4fcac9c",
+  "prompts": {},
+  "sessions": {
+    "s_d659c6ca33e587": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27915f87-7b07-430b-82bf-f37ddff927d1",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Julien Landuré <julien.landure@gmail.com>"
+    }
+  }
+}
