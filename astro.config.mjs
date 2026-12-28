@@ -24,6 +24,11 @@ export default defineConfig({
   ],
   vite: {
     plugins: [tailwindcss()],
+    resolve: {
+      // Firebase services register themselves in the @firebase/app registry:
+      // two copies in the bundle break getAuth() ("Component auth has not been registered yet").
+      dedupe: ['@firebase/app'],
+    },
     build: {
       rollupOptions: {
         output: {
