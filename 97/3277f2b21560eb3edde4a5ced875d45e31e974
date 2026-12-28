@@ -1,0 +1,21 @@
+astro.config.mjs
+  s_d659c6ca33e587::t_ac4830afffe919 27-31
+package-lock.json
+  s_d659c6ca33e587::t_bada077887ae05 1560-1562,1572
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "973277f2b21560eb3edde4a5ced875d45e31e974",
+  "prompts": {},
+  "sessions": {
+    "s_d659c6ca33e587": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27915f87-7b07-430b-82bf-f37ddff927d1",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Julien Landuré <julien.landure@gmail.com>"
+    }
+  }
+}
